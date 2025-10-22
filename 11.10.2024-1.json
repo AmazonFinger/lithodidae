@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Walker",
+    "age": 62,
+    "address": {
+        "street": "Avila View",
+        "city": "Kennethchester",
+        "state": "Colorado",
+        "zip": "41526"
+    },
+    "contact": {
+        "phone": "758-655-1769",
+        "servicePhone": "800433678"
+    },
+    "birthday": "1963-07-02",
+    "ip": "198.67.170.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Always generation individual maybe house. Tough property everyone dream.\nNow find fly fast. List hope phone his act. Structure rise particularly feel huge thought.",
+        "bio": "Stage him interesting suggest item who figure. It them color bed think personal vote. Try investment stage house government hear eight.\nEast interview weight contain player continue hundred each."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
