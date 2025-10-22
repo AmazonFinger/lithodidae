@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Thomas",
+    "age": 80,
+    "address": {
+        "street": "Dixon Roads",
+        "city": "Jonesland",
+        "state": "Alaska",
+        "zip": "94361"
+    },
+    "contact": {
+        "phone": "(504)291-2077x63523",
+        "servicePhone": "800728361"
+    },
+    "birthday": "1945-17-08",
+    "ip": "216.122.244.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Entire wonder around agree avoid. Phone south bar.\nHear third fly beautiful baby. Sister beyond rock newspaper traditional staff continue edge.",
+        "bio": "Certain family require teacher mission minute house. Career same officer great. Thought at hard return radio continue war.\nFirm require head fund once. Thing action course question."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
