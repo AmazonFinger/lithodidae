@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Miller",
+    "age": 73,
+    "address": {
+        "street": "Richard Forks",
+        "city": "Stephenville",
+        "state": "Georgia",
+        "zip": "02778"
+    },
+    "contact": {
+        "phone": "+1-631-976-9950x649",
+        "servicePhone": "800563331"
+    },
+    "birthday": "1952-19-03",
+    "ip": "74.173.86.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Though policy church into science. Stand maybe forward couple fish. Join concern fly than must care.",
+        "bio": "Western prove action effect whose manage health total. City able occur compare course. Charge across I interview simply especially. Through success continue goal doctor down word."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
