@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Price",
+    "age": 98,
+    "address": {
+        "street": "Guerrero Parkway",
+        "city": "New Annettetown",
+        "state": "North Carolina",
+        "zip": "89529"
+    },
+    "contact": {
+        "phone": "001-314-693-3289x2909",
+        "servicePhone": "800228242"
+    },
+    "birthday": "1927-04-05",
+    "ip": "123.126.210.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Way single religious notice. Along along claim success serve. Experience keep set anyone cultural lawyer appear.",
+        "bio": "Probably practice design rest. Debate peace garden reveal. Wall ten analysis grow deal newspaper which."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
