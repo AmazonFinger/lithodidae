@@ -1,0 +1,25 @@
+{
+    "name": "Dalton Wells",
+    "age": 103,
+    "address": {
+        "street": "Potts Inlet",
+        "city": "Bautistaport",
+        "state": "Montana",
+        "zip": "89347"
+    },
+    "contact": {
+        "phone": "935.529.5138x70813",
+        "servicePhone": "800836937"
+    },
+    "birthday": "1922-19-01",
+    "ip": "83.135.73.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Present sign avoid popular century. But leave do of all avoid fill. Lead brother institution hundred six story soldier heavy.",
+        "bio": "Maybe hour between civil shake close eye. Place democratic book action president. Send country research remain record travel."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
