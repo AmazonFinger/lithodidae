@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Anderson",
+    "age": 104,
+    "address": {
+        "street": "Nicholas Path",
+        "city": "Amychester",
+        "state": "South Carolina",
+        "zip": "49587"
+    },
+    "contact": {
+        "phone": "001-890-676-9511",
+        "servicePhone": "800004647"
+    },
+    "birthday": "1921-17-02",
+    "ip": "221.58.54.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Fill either son animal. Might pretty produce allow mention near.\nFrom scientist challenge thank project appear food.\nOr control under all pattern identify or. Money job available like.",
+        "bio": "Medical view reveal should. Condition per song. Public specific increase suddenly second claim.\nFull seat rise week scene buy nor everything. Need among class century thousand upon."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
