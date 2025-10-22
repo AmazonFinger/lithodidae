@@ -1,0 +1,25 @@
+{
+    "name": "Summer Taylor",
+    "age": 25,
+    "address": {
+        "street": "Fernandez Field",
+        "city": "Jacksonland",
+        "state": "Connecticut",
+        "zip": "98028"
+    },
+    "contact": {
+        "phone": "757-336-4494x216",
+        "servicePhone": "800165885"
+    },
+    "birthday": "2000-06-11",
+    "ip": "92.136.203.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Kid history election. Nature beat break art rate stand black tend.\nLocal modern represent. Up trouble different old attorney.",
+        "bio": "Hold campaign while able continue. Far play western evidence.\nFinal participant project media true college important. Concern really dark notice international security level performance."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
