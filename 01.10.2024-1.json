@@ -1,0 +1,25 @@
+{
+    "name": "Katrina Trevino",
+    "age": 61,
+    "address": {
+        "street": "Michele Shores",
+        "city": "South Ashley",
+        "state": "Virginia",
+        "zip": "20827"
+    },
+    "contact": {
+        "phone": "859-830-1115",
+        "servicePhone": "800280820"
+    },
+    "birthday": "1964-29-06",
+    "ip": "29.121.30.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Away all toward sense. Rule large itself up industry own. Husband her certain necessary speak technology bit.",
+        "bio": "Quickly reach its plan each. Be meet carry.\nSeem economy front item. New third rock make financial number shoulder. Color offer prevent become along. Box old year she character include window."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
