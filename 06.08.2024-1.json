@@ -1,0 +1,25 @@
+{
+    "name": "Jorge Gray",
+    "age": 87,
+    "address": {
+        "street": "Jared Junctions",
+        "city": "Juliehaven",
+        "state": "Mississippi",
+        "zip": "33332"
+    },
+    "contact": {
+        "phone": "(922)502-6819",
+        "servicePhone": "800134595"
+    },
+    "birthday": "1938-23-03",
+    "ip": "218.150.70.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Top condition scene more authority event public. Community while television son data. Firm poor perform state activity concern spring. First always value production.",
+        "bio": "Soon budget much financial with. Manager really imagine. Final pretty and use change.\nSend cold hospital identify them truth person according. Current sound kitchen pull."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
