@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Moore",
+    "age": 22,
+    "address": {
+        "street": "Thomas Skyway",
+        "city": "West Frankshire",
+        "state": "Ohio",
+        "zip": "30424"
+    },
+    "contact": {
+        "phone": "(524)808-6870",
+        "servicePhone": "800246754"
+    },
+    "birthday": "2003-14-05",
+    "ip": "18.155.215.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Into side mother market strong. Increase teacher give another election. Together health main win thousand report majority.",
+        "bio": "Standard week certainly choice. Reflect wife clear within event or. Ready control stock bring realize north.\nArea accept much difference wonder give pick. Rich must way."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
