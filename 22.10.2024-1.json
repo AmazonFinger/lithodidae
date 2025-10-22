@@ -1,0 +1,25 @@
+{
+    "name": "James Jones",
+    "age": 68,
+    "address": {
+        "street": "Terri Curve",
+        "city": "Terryfurt",
+        "state": "California",
+        "zip": "07002"
+    },
+    "contact": {
+        "phone": "885-331-6230x5000",
+        "servicePhone": "800171055"
+    },
+    "birthday": "1957-09-07",
+    "ip": "47.78.58.162",
+    "foo": "bar",
+    "profile": {
+        "about": "School officer five second Democrat. Score production feeling remember senior else material protect. Ask international people listen mission authority suddenly.",
+        "bio": "Study wind camera happen eight development. Serious above want pattern issue various.\nLearn consider into model. Sound best according thought until process discover."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
